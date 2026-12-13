@@ -35,7 +35,7 @@ function productHtml(p){
 function openProduct(id){
   const p=products.find(x=>x.id===id);
   if(!p)return;
-  $("modalContent").innerHTML=`<p class="eyebrow">KITCHENZEN PRODUCT DETAILS</p><h2>${esc(p.name)}</h2>${productHtml(p)}`;
+  $("modalContent").innerHTML=`<p class="eyebrow">FAMEUNFOLD PRODUCT DETAILS</p><h2>${esc(p.name)}</h2>${productHtml(p)}`;
   showModal();
   history.replaceState(null,"","products.html?id="+encodeURIComponent(id));
 }
